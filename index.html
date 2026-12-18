@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>U B Marine Electrical | Main Switchboard Manufacturer, Sibu</title>
 <meta name="description" content="U B Marine Electrical Sdn. Bhd. manufactures main switchboards and provides electrical design, fabrication, wiring and installation in Sibu, Sarawak.">
 <link rel="canonical" href="https://ubmarine.com.my/">
@@ -21,6 +21,33 @@
 <meta name="twitter:image" content="https://ubmarine.com.my/assets/hero-msb.jpg">
 <link rel="preload" as="image" href="assets/hero-msb.jpg">
 <link rel="icon" type="image/png" href="assets/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://ubmarine.com.my/#business",
+  "name": "U B Marine Electrical Sdn. Bhd.",
+  "url": "https://ubmarine.com.my/",
+  "description": "Main switchboard manufacturing, electrical design, fabrication, wiring and installation in Sibu, Sarawak.",
+  "image": "https://ubmarine.com.my/assets/hero-msb.jpg",
+  "logo": "https://ubmarine.com.my/assets/logo.png",
+  "telephone": "+60168869154",
+  "email": "nsyit9@ubmarine.com.my",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Lot 203, Block 5, Seduan Land District",
+    "addressLocality": "Sibu",
+    "addressRegion": "Sarawak",
+    "postalCode": "96000",
+    "addressCountry": "MY"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=U+B+Marine+Electrical+Sdn.+Bhd.%2C+Sibu&query_place_id=ChIJW9ESG5x59zERUG4FS0936yQ",
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"16:30"}
+  ]
+}
+</script>
 <style>
   :root{
     --navy:#0b2340;
@@ -505,6 +532,35 @@
 .wa-contacts{position:fixed;right:22px;bottom:90px;width:min(300px,calc(100vw - 32px));padding:20px;background:white;color:var(--navy);border-radius:14px;box-shadow:0 8px 35px rgba(11,35,64,.2);z-index:301;border:1px solid #e2e8ee;}.wa-contacts[hidden]{display:none}.wa-contacts strong{display:block;font-size:15px;margin-bottom:12px}.wa-contacts a{display:block;padding:12px;border-radius:8px;color:var(--navy);text-decoration:none}.wa-contacts a:hover,.wa-contacts a:focus-visible{background:#edf9f1}.wa-contacts small{display:block;color:var(--muted);margin-top:3px}.wa-contacts a:focus-visible{outline:2px solid #168540}@media(max-width:520px){.wa-contacts{right:16px;bottom:78px}}
 .factory-locations{min-width:0}.factory-location+.factory-location{margin-top:22px;padding-top:20px;border-top:1px solid #e2e8ee}.factory-directions{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;padding:9px 15px;border:1px solid var(--accent-2);border-radius:7px;color:var(--accent-2);font-size:14px;font-weight:600;text-decoration:none}.factory-directions:hover{background:#e9f5f5}.factory-directions:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .address-link{color:var(--text);text-decoration:underline;text-decoration-color:#9cb6c7;text-underline-offset:4px;overflow-wrap:anywhere}.address-link:hover{color:var(--accent-2)}.address-link:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:3px}.factory-note{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.6}
+  /* Contact choices stay within reach on a phone. */
+  .hero-location{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:18px;color:#e0e8f1;font-size:14px;text-underline-offset:4px;}
+  .hero-location:hover{text-decoration:underline;color:white;}
+  .hero-location svg{width:18px;height:18px;flex:none;}
+  .contact-bar{display:none;}
+  .quote-contact{border:0;min-width:0;padding:0;margin:0;}
+  .quote-contact legend{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:5px;}
+  .contact-choice{font-size:13px;font-weight:400;color:var(--muted);margin-bottom:12px;}
+  .contact-error{margin-top:10px;color:#a22525;font-size:13px;}
+  .quote-fields input[aria-invalid=true]{border-color:#b92828;}
+  .quote-attachments{border:1px solid #dce4ec;border-radius:10px;padding:14px 16px;min-width:0;}
+  .quote-attachments summary{color:var(--accent-2);font-size:14px;font-weight:600;cursor:pointer;min-height:24px;}
+  .quote-attachments[open] summary{margin-bottom:16px;}
+  .quote-fields textarea::placeholder{color:#687b8d;opacity:1;}
+  .email-backup{margin-top:8px;font-size:12px;color:var(--muted);overflow-wrap:anywhere;}
+  .email-backup a{text-decoration:underline;text-underline-offset:3px;}
+  @media(max-width:600px){
+    body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));}
+    html{scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom,0px));}
+    .contact-bar{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:300;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #dce4ec;box-shadow:0 -4px 18px rgba(11,35,64,.08);}
+    .contact-bar a,.contact-bar button{display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:46px;padding:8px 4px;border:0;border-radius:8px;background:#edf3f6;color:var(--navy);font:600 13px/1.2 "Segoe UI","PingFang SC",Arial,sans-serif;cursor:pointer;}
+    .contact-bar .contact-whatsapp{background:#087c64;color:#fff;}
+    .contact-bar svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+    .wa-float{display:none;}
+    .wa-contacts{bottom:calc(84px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 110px - env(safe-area-inset-bottom,0px));overflow:auto;}
+    footer .container{padding-right:20px;}
+    .quote-fields input,.quote-fields select,.quote-fields textarea{font-size:16px;}
+  }
+  @media(max-width:360px){.contact-bar a,.contact-bar button{font-size:12px;gap:5px;}}
 </style>
 </head>
 <body>
@@ -543,11 +599,10 @@
     <p class="sub" data-en>We design, build, wire and install switchboards for marine and industrial projects. From drawings to commissioning, our team handles the work in-house.</p>
     <p class="sub" data-cn data-cn-block>专注船舶与工业主配电盘设计、制造、配线与安装。从图纸到现场调试，由我们的团队一手完成。</p>
     <div class="hero-cta">
-      <a href="#quote" class="btn btn-primary" data-en>Request a Quote</a>
-      <a href="#quote" class="btn btn-primary" data-cn>获取报价</a>
-      <a href="#services" class="btn btn-outline" data-en>Our Services</a>
-      <a href="#services" class="btn btn-outline" data-cn>查看服务</a>
+      <a href="https://wa.me/60168799152" target="_blank" rel="noopener" class="btn btn-primary"><span data-en>Enquire on WhatsApp</span><span data-cn>WhatsApp 询价</span></a>
+      <a href="#quote" class="btn btn-outline"><span data-en>Request a Quote</span><span data-cn>填写询价表</span></a>
     </div>
+    <a class="hero-location" href="https://www.google.com/maps/dir/?api=1&amp;destination=U+B+Marine+Electrical+Sdn.+Bhd.%2C+Sibu&amp;destination_place_id=ChIJW9ESG5x59zERUG4FS0936yQ&amp;travelmode=driving&amp;dir_action=navigate" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en>Visit our office in Sibu · Directions ↗</span><span data-cn>前往诗巫新厂办公室 · 导航 ↗</span></a>
   </div>
 </section>
 
@@ -707,11 +762,19 @@
       <p class="quote-trap" aria-hidden="true"><label>Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="quote-fields">
         <label><span data-en>Name *</span><span data-cn>姓名 *</span><input name="name" autocomplete="name" required maxlength="100"></label>
-        <label><span data-en>Company *</span><span data-cn>公司名称 *</span><input name="company" autocomplete="organization" required maxlength="160"></label>
-        <label><span data-en>Phone / WhatsApp *</span><span data-cn>电话 / WhatsApp *</span><input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label>
-        <label><span data-en>Email *</span><span data-cn>邮箱 *</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
-        <label class="quote-wide"><span data-en>Service required *</span><span data-cn>需要的服务 *</span><select name="service" required>
-          <option value="" data-quote-en="Select a service" data-quote-cn="请选择服务">Select a service</option>
+        <label><span data-en>Company (optional)</span><span data-cn>公司名称（选填）</span><input name="company" autocomplete="organization" maxlength="160"></label>
+        <fieldset class="quote-contact quote-wide" aria-describedby="contactChoiceHelp">
+          <legend><span data-en>How can we reach you? *</span><span data-cn>怎样联系您？*</span></legend>
+          <p class="contact-choice" id="contactChoiceHelp"><span data-en>Fill in a phone / WhatsApp number or an email. One is enough.</span><span data-cn>电话／WhatsApp 或邮箱，填一个就可以。</span></p>
+          <div class="quote-fields">
+            <label><span data-en>Phone / WhatsApp</span><span data-cn>电话 / WhatsApp</span><input name="phone" type="tel" autocomplete="tel" required maxlength="40" aria-describedby="contactChoiceHelp contactError"></label>
+            <label><span data-en>Email</span><span data-cn>邮箱</span><input name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="contactChoiceHelp"></label>
+          </div>
+          <p id="contactError" class="contact-error" role="alert" hidden><span data-en>Please enter a phone / WhatsApp number or an email.</span><span data-cn>请填写电话／WhatsApp 或邮箱，填一个就可以。</span></p>
+          <noscript><p class="quote-help">Please enter a phone number when JavaScript is disabled. / 浏览器未启用 JavaScript 时，请填写电话号码。</p></noscript>
+        </fieldset>
+        <label class="quote-wide"><span data-en>Service (optional)</span><span data-cn>需要的服务（选填）</span><select name="service">
+          <option value="General enquiry" data-quote-en="Not sure yet — let's discuss" data-quote-cn="还不确定，想先咨询">Not sure yet — let's discuss</option>
           <option value="Main switchboard" data-quote-en="Main switchboard (MSB)" data-quote-cn="主配电盘（MSB）">Main switchboard (MSB)</option>
           <option value="Synchronizing switchboard" data-quote-en="Generator synchronizing switchboard" data-quote-cn="发电机同步配电盘">Generator synchronizing switchboard</option>
           <option value="Marine installation" data-quote-en="Marine electrical installation" data-quote-cn="船舶电气安装">Marine electrical installation</option>
@@ -719,11 +782,16 @@
           <option value="Maintenance and repair" data-quote-en="Maintenance / repair" data-quote-cn="维护 / 维修">Maintenance / repair</option>
           <option value="Other" data-quote-en="Other enquiry" data-quote-cn="其他咨询">Other enquiry</option>
         </select></label>
-        <label class="quote-wide"><span data-en>Project details *</span><span data-cn>项目说明 *</span><textarea name="message" required rows="5" maxlength="5000"></textarea></label>
-        <label><span data-en>Drawing (optional)</span><span data-cn>图纸（选填）</span><input name="drawing" type="file" accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.webp" aria-describedby="quoteFileHelp"></label>
-        <label><span data-en>Photo (optional)</span><span data-cn>照片（选填）</span><input name="photo" type="file" accept=".jpg,.jpeg,.png,.webp,.heic,.heif" aria-describedby="quoteFileHelp"></label>
+        <label class="quote-wide"><span data-en>What do you need? *</span><span data-cn>您需要什么？*</span><textarea name="message" required rows="4" maxlength="5000" placeholder="Tell us what you need, your project location and when you need it." data-placeholder-en="Tell us what you need, your project location and when you need it." data-placeholder-cn="简单说明需要什么、项目在哪里，以及什么时候需要。"></textarea></label>
+        <details class="quote-attachments quote-wide">
+          <summary><span data-en>Add a drawing or photo (optional)</span><span data-cn>添加图纸或照片（选填）</span></summary>
+          <div class="quote-fields">
+            <label><span data-en>Drawing</span><span data-cn>图纸</span><input name="drawing" type="file" accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.webp" aria-describedby="quoteFileHelp"></label>
+            <label><span data-en>Photo</span><span data-cn>照片</span><input name="photo" type="file" accept=".jpg,.jpeg,.png,.webp,.heic,.heif" aria-describedby="quoteFileHelp"></label>
+          </div>
+          <p class="quote-help" id="quoteFileHelp"><span data-en>Up to 2 files: maximum 5 MB each and 7 MB combined. For larger files, please contact us on WhatsApp.</span><span data-cn>最多 2 个文件：单个不超过 5 MB，合计不超过 7 MB。较大文件请通过 WhatsApp 联系我们。</span></p>
+        </details>
       </div>
-      <p class="quote-help" id="quoteFileHelp"><span data-en>Up to 2 files: maximum 5 MB each and 7 MB combined. For larger files, please contact us on WhatsApp.</span><span data-cn>最多 2 个文件：单个不超过 5 MB，合计不超过 7 MB。较大文件请通过 WhatsApp 联系我们。</span></p>
       <p class="quote-help"><span data-en>We use your details to assess and respond to your enquiry. Unsuccessful enquiries are kept for 6 months after the last meaningful contact. Read our <a href="/privacy.html">Privacy Notice</a> (English / Bahasa Malaysia).</span><span data-cn>资料用于评估及回复本次询价。未成交询价在最后一次实质联系后保留 6 个月。请阅读<a href="/privacy.html">隐私通知</a>（英文／马来文）。</span><br><span lang="ms">Maklumat digunakan untuk menilai dan menjawab pertanyaan anda. Pertanyaan yang tidak menjadi projek disimpan selama 6 bulan selepas hubungan terakhir yang bermakna. Baca <a href="/privacy.html#ms">Notis Privasi</a>.</span></p>
       <p class="quote-help"><span data-en>Only upload project files you are authorised to share. Remove identity documents, passwords, bank details, personal data about others and confidential information; contact us first to arrange a suitable transfer method.</span><span data-cn>仅上传您有权分享的项目文件。请移除身份证件、密码、银行资料、他人个人资料及机密内容；如需传送，请先联系我们安排合适方式。</span><br><span lang="ms">Muat naik hanya fail projek yang dibenarkan untuk dikongsi. Jangan sertakan dokumen pengenalan, kata laluan, butiran bank, data peribadi orang lain atau maklumat sulit.</span></p>
       <label class="quote-consent"><input type="checkbox" name="enquiry-consent" value="agreed-2026-11-06" required><span><span data-en>I consent to U B Marine Electrical processing the information I provide to assess, contact me about and respond to this enquiry as described in the Privacy Notice. *</span><span data-cn>我同意 U B Marine Electrical 按隐私通知所述，为评估、联系及回复本次询价处理我提供的资料。*</span><br><span lang="ms">Saya bersetuju U B Marine Electrical memproses maklumat yang saya berikan untuk menilai, menghubungi saya dan menjawab pertanyaan ini seperti diterangkan dalam Notis Privasi. *</span></span></label>
@@ -786,10 +854,11 @@
           <div class="ic">✉️</div>
           <div>
             <div class="lbl" data-en>Email</div><div class="lbl" data-cn data-cn-block>邮箱</div>
-            <a class="email-link" href="mailto:ubest88@hotmail.com">
+            <a class="email-link" href="mailto:nsyit9@ubmarine.com.my">
               <svg class="email-icon" viewBox="0 0 24 24"><path d="M2 5.5C2 4.67 2.67 4 3.5 4h17c.83 0 1.5.67 1.5 1.5v13c0 .83-.67 1.5-1.5 1.5h-17C2.67 20 2 19.33 2 18.5v-13zm2.2.5 7.8 5.85L19.8 6H4.2zM20 8.13l-7.42 5.57a1 1 0 0 1-1.16 0L4 8.13V18h16V8.13z"/></svg>
-              ubest88@hotmail.com
+              nsyit9@ubmarine.com.my
             </a>
+            <p class="email-backup"><span data-en>Alternative email: </span><span data-cn>其他联络邮箱：</span><a href="mailto:ubest88@hotmail.com">ubest88@hotmail.com</a></p>
           </div>
         </div>
         <div class="info-row">
@@ -841,7 +910,7 @@
           <li><a href="https://wa.me/60168869150" target="_blank" rel="noopener"><span data-en>+60 16-886 9150 · Mr. Yit Siew Shinng (Managing Director)</span><span data-cn>+60 16-886 9150 · Yit Siew Shinng 先生（董事总经理）</span></a></li>
           <li><a href="https://wa.me/60168799152" target="_blank" rel="noopener"><span data-en>+60 16-879 9152 · Mr. Yit Nai Soon (Executive Director)</span><span data-cn>+60 16-879 9152 · Yit Nai Soon 先生（执行董事）</span></a></li>
           <li><a href="https://wa.me/60168869154" target="_blank" rel="noopener">+60 16-886 9154 <span data-en>(Office)</span><span data-cn>（办公室）</span></a></li>
-          <li><a href="mailto:ubest88@hotmail.com">ubest88@hotmail.com</a></li>
+          <li><a href="mailto:nsyit9@ubmarine.com.my">nsyit9@ubmarine.com.my</a></li>
           <li data-en>Sibu, Sarawak, Malaysia</li>
           <li data-cn data-cn-block>马来西亚砂拉越诗巫</li>
         </ul>
@@ -856,9 +925,14 @@
 </footer>
 
 <div id="waContacts" class="wa-contacts" hidden role="region" aria-labelledby="waContactsTitle"><strong id="waContactsTitle"><span data-en>Who would you like to contact?</span><span data-cn>请选择联系对象</span></strong><a href="https://wa.me/60168799152" target="_blank" rel="noopener"><span>Mr. Yit Nai Soon</span><small>+60 16-879 9152</small></a><a href="https://wa.me/60168869154" target="_blank" rel="noopener"><span data-en>Office</span><span data-cn>办公室</span><small>+60 16-886 9154</small></a></div>
-<button type="button" class="wa-float" aria-label="Choose a WhatsApp contact" aria-expanded="false" aria-controls="waContacts" style="border:0;cursor:pointer">
+<button type="button" class="wa-float" data-wa-trigger aria-label="Choose a WhatsApp contact" aria-expanded="false" aria-controls="waContacts" style="border:0;cursor:pointer">
   <svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.062 2.313 7.031L4 29l7.163-2.281A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.938a9.9 9.9 0 0 1-5.049-1.375l-.362-.214-4.25 1.354 1.375-4.144-.235-.375A9.9 9.9 0 0 1 6.063 15c0-5.487 4.451-9.938 9.938-9.938S25.938 9.513 25.938 15 21.487 24.938 16.001 24.938zm5.438-7.438c-.297-.148-1.757-.867-2.03-.966-.273-.099-.472-.148-.67.148-.198.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.387-1.473-.882-.787-1.478-1.76-1.652-2.057-.173-.297-.019-.457.13-.604.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.67-1.614-.918-2.211-.242-.579-.489-.5-.67-.51l-.57-.01c-.198 0-.52.075-.792.372-.273.297-1.04 1.017-1.04 2.48 0 1.463 1.065 2.877 1.213 3.075.148.198 2.096 3.2 5.08 4.487.71.306 1.262.489 1.694.626.712.227 1.36.195 1.873.118.571-.085 1.757-.719 2.005-1.413.248-.694.248-1.288.173-1.413-.075-.124-.273-.198-.57-.347z"/></svg>
 </button>
+<div class="contact-bar" role="group" aria-label="Quick contact">
+  <button type="button" class="contact-whatsapp" data-wa-trigger aria-expanded="false" aria-controls="waContacts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 2c-2-1-3-2-4-4l2-1-1-3Z"/></svg><span>WhatsApp</span></button>
+  <a href="tel:+60168869154"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span data-en>Call</span><span data-cn>致电</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=U+B+Marine+Electrical+Sdn.+Bhd.%2C+Sibu&amp;destination_place_id=ChIJW9ESG5x59zERUG4FS0936yQ&amp;travelmode=driving&amp;dir_action=navigate" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en>Directions</span><span data-cn>导航</span></a>
+</div>
 
 <dialog id="photoViewer" aria-labelledby="photoTitle" aria-describedby="photoDescription"><button type="button" id="photoClose" class="photo-close" aria-label="Close photo">×</button><figure><img id="photoFull" alt=""><figcaption><span id="photoTitle"></span><p id="photoDescription" class="photo-description"></p></figcaption></figure></dialog>
 <script>
@@ -886,6 +960,9 @@
     document.querySelector('.skip-link').textContent = cn ? '跳到主要内容' : 'Skip to content';
     document.querySelector('.wa-float').setAttribute('aria-label', cn ? '选择 WhatsApp 联系人' : 'Choose a WhatsApp contact');
     document.querySelectorAll('[data-quote-en]').forEach(option => { option.textContent = option.getAttribute(cn ? 'data-quote-cn' : 'data-quote-en'); });
+    document.querySelectorAll('[data-placeholder-en]').forEach(input => { input.placeholder = input.getAttribute(cn ? 'data-placeholder-cn' : 'data-placeholder-en'); });
+    document.querySelector('.contact-bar').setAttribute('aria-label', cn ? '快捷联络' : 'Quick contact');
+    updateContactValidity();
     const quoteLanguage = document.getElementById('quoteLanguage'); if (quoteLanguage) quoteLanguage.value = cn ? 'zh' : 'en';
     if (typeof renderQuoteStatus === 'function') renderQuoteStatus();
     if (selectedPhoto) renderPhotoCaption(cn);
@@ -1021,6 +1098,20 @@
   var quoteState = '';
   const quoteForm = document.getElementById('quoteForm');
   const quoteButton = document.getElementById('quoteSubmit');
+  function updateContactValidity() {
+    const form = document.getElementById('quoteForm');
+    const phone = form.elements.phone;
+    const hasContact = phone.value.trim() || form.elements.email.value.trim();
+    phone.required = false;
+    phone.setCustomValidity(hasContact ? '' : (html.dataset.lang === 'cn' ? '请填写电话／WhatsApp 或邮箱，填一个就可以。' : 'Please enter a phone / WhatsApp number or an email.'));
+    if (hasContact) {document.getElementById('contactError').hidden = true;phone.removeAttribute('aria-invalid');}
+  }
+  ['phone','email'].forEach(name => ['input','change'].forEach(event => quoteForm.elements[name].addEventListener(event, updateContactValidity)));
+  quoteForm.elements.phone.addEventListener('invalid', () => {
+    if (quoteForm.elements.phone.validity.customError) {document.getElementById('contactError').hidden = false;quoteForm.elements.phone.setAttribute('aria-invalid','true');}
+  });
+  quoteForm.addEventListener('reset', () => {document.getElementById('contactError').hidden = true;quoteForm.elements.phone.removeAttribute('aria-invalid');queueMicrotask(updateContactValidity);});
+  updateContactValidity();
   function renderQuoteStatus() {
     const status = document.getElementById('quoteStatus');
     const state = quoteState || ''; const cn = html.dataset.lang === 'cn';
@@ -1060,7 +1151,16 @@
 </script>
 
 <script>
-(function(){const trigger=document.querySelector('.wa-float');const panel=document.getElementById('waContacts');function close(){panel.hidden=true;trigger.setAttribute('aria-expanded','false');}trigger.addEventListener('click',function(){panel.hidden=!panel.hidden;trigger.setAttribute('aria-expanded',String(!panel.hidden));});document.addEventListener('click',function(event){if(!panel.contains(event.target)&&!trigger.contains(event.target))close();});document.addEventListener('keydown',function(event){if(event.key==='Escape'&&!panel.hidden){close();trigger.focus();}});panel.addEventListener('click',function(event){if(event.target.closest('a'))close();});})();
+(function(){
+  const triggers = Array.from(document.querySelectorAll('[data-wa-trigger]'));
+  const panel = document.getElementById('waContacts');
+  let lastTrigger = triggers[0];
+  function setOpen(open){panel.hidden=!open;triggers.forEach(trigger => trigger.setAttribute('aria-expanded',String(open)));}
+  triggers.forEach(trigger => trigger.addEventListener('click', () => {lastTrigger=trigger;setOpen(panel.hidden);if(!panel.hidden)panel.querySelector('a').focus();}));
+  document.addEventListener('click', event => {if(!panel.contains(event.target)&&!event.target.closest('[data-wa-trigger]'))setOpen(false);});
+  document.addEventListener('keydown', event => {if(event.key==='Escape'&&!panel.hidden){setOpen(false);lastTrigger.focus();}});
+  panel.addEventListener('click', event => {if(event.target.closest('a'))setOpen(false);});
+})();
 </script>
 </body>
 </html>
