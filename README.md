@@ -17,9 +17,8 @@
 
 ## 地址与联络
 
-- 新厂／办公室：Lot 203, Block 5, Seduan Land District, 96000 Sibu, Sarawak, Malaysia。
-- 新厂 Google Maps Place ID：`ChIJW9ESG5x59zERUG4FS0936yQ`。导航不固定起点，由访客在地图中选择。
-- 旧厂／铁工车间：No. 28, Lorong 4, Jalan Ding Lik Kwong, Sungai Merah, 96000 Sibu, Sarawak。保留独立地图 `https://maps.app.goo.gl/bQZ2tp53v4z422Cp9`。
+- 唯一对外地址：No. 28, Lorong 4, Jalan Ding Lik Kwong, Sungai Merah, 96000 Sibu, Sarawak, Malaysia。
+- 地图位置：`https://maps.app.goo.gl/bQZ2tp53v4z422Cp9`；所有导航入口统一使用此位置的已核对坐标 `2.3318098,111.8353265`，不固定访客起点。
 - 办公室电话：+60 16-886 9154。
 - 主要联络邮箱：nsyit9@ubmarine.com.my；备用邮箱：ubest88@hotmail.com。
 - 周一至周五 08:00–17:00，周六 08:00–16:30。
@@ -31,10 +30,10 @@
 未启用 JavaScript 时电话为必填。图纸、照片可展开选填，单个最多 5 MB，合计最多 7 MB。
 提交失败保留输入；只有服务接受后才清空表单。
 
-## 2026-12-18 优化
+## 官网联络功能（2026-12-21 更新）
 
-- 首页提供 WhatsApp 询价、表单及新厂导航。
-- 600px 以下屏幕固定显示 WhatsApp、电话、导航，并为底部安全区域预留空间。点击导航先选择「新厂／办公室」或「旧厂／铁工车间」，选好后才打开对应地图；支持关闭、点外部及 Escape 返回。
+- 首页提供 WhatsApp 询价、表单及工厂导航。
+- 600px 以下屏幕固定显示 WhatsApp、电话、导航，并为底部安全区域预留空间。导航直接打开唯一工厂位置，不再显示地址选择菜单。
 - 简化询价，保留同意、隐私说明及现有上传限制。
 - 公司域名邮箱为主要联络方式，Hotmail 保留为备用。
 - 加入与可见公司资料一致的 LocalBusiness 结构化数据、robots.txt 与 sitemap.xml；不保证搜索排名。
